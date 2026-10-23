@@ -27,6 +27,15 @@ Explore the repository's contents, delve into research methodologies and impleme
 - ✅ Model benchmarking and evaluation results
 - ✅ Thesis templates, synopsis files, and academic resources
 
+### Litterateur Review Table
+
+- ✅ No
+- ✅ Study/Authors and Year
+- ✅ Dataset Corpus used
+- ✅ Model Architectures evaluated
+- ✅ Model benchmarking and evaluation results
+- ✅ Reported performance Metric
+
 ### Repository Goals
 
 - Support academic collaboration among students and researchers
