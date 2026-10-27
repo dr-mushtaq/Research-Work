@@ -31,11 +31,11 @@ Explore the repository's contents, delve into research methodologies and impleme
 
 - ✅ No
 - ✅ Study/Authors and Year
-- ✅ Dataset Corpus used
+- ✅ Context of Dataset
 - ✅ Model Architectures evaluated
 - ✅ Model benchmarking and evaluation results
 - ✅ Reported performance Metric
-
+- ✅ Problem-Research Gap
 ### Repository Goals
 
 - Support academic collaboration among students and researchers
